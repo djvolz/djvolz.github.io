@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" font-family="Inter, -apple-system, 'Helvetica Neue', Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">The Axin scaffold protects GSK3β from cross-pathway inhibition</title>
+  <desc id="d">Left: free GSK3β is phosphorylated by kinases from other pathways (Akt or PKA) and switched off. Right: when GSK3β is bound to the Wnt scaffold protein Axin, those kinases are blocked from adding the phosphate, so GSK3β stays active.</desc>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2c2c2c"/>
+    </marker>
+  </defs>
+  <rect width="640" height="360" fill="#ffffff"/>
+
+  <!-- divider -->
+  <line x1="320" y1="40" x2="320" y2="290" stroke="#bbbbbb" stroke-width="1.5" stroke-dasharray="5 5"/>
+
+  <!-- LEFT: free GSK3β -->
+  <text x="168" y="52" font-size="15" font-weight="600" fill="#2c2c2c" text-anchor="middle">Free GSK3β</text>
+  <rect x="36" y="140" width="92" height="44" rx="12" fill="#D6ECEE" stroke="#2A7F86" stroke-width="2"/>
+  <text x="82" y="167" font-size="14" fill="#2A7F86" text-anchor="middle" font-weight="600">Akt / PKA</text>
+  <line x1="134" y1="162" x2="182" y2="162" stroke="#2c2c2c" stroke-width="2" marker-end="url(#arr)"/>
+  <ellipse cx="236" cy="162" rx="46" ry="30" fill="#f3f3f3" stroke="#666666" stroke-width="2"/>
+  <text x="236" y="167" font-size="15" fill="#666666" text-anchor="middle" font-weight="600">GSK3β</text>
+  <circle cx="276" cy="134" r="12" fill="#ffffff" stroke="#C0392B" stroke-width="2"/>
+  <text x="276" y="139" font-size="13" fill="#C0392B" text-anchor="middle" font-weight="700">P</text>
+  <text x="236" y="254" font-size="15" fill="#C0392B" text-anchor="middle" font-weight="600">switched off</text>
+
+  <!-- RIGHT: Axin-bound GSK3β -->
+  <text x="472" y="52" font-size="15" font-weight="600" fill="#2c2c2c" text-anchor="middle">GSK3β bound to Axin</text>
+  <rect x="340" y="140" width="92" height="44" rx="12" fill="#D6ECEE" stroke="#2A7F86" stroke-width="2"/>
+  <text x="386" y="167" font-size="14" fill="#2A7F86" text-anchor="middle" font-weight="600">Akt / PKA</text>
+  <line x1="438" y1="162" x2="474" y2="162" stroke="#C0392B" stroke-width="2"/>
+  <line x1="474" y1="149" x2="474" y2="175" stroke="#C0392B" stroke-width="3" stroke-linecap="round"/>
+  <rect x="398" y="190" width="206" height="32" rx="16" fill="#FFE3D1" stroke="#FF6C0C" stroke-width="2"/>
+  <text x="434" y="211" font-size="14" fill="#2c2c2c" text-anchor="middle" font-weight="600">Axin</text>
+  <ellipse cx="536" cy="160" rx="46" ry="29" fill="#FF6C0C" stroke="#FF6C0C" stroke-width="2"/>
+  <text x="536" y="165" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="600">GSK3β</text>
+  <text x="501" y="254" font-size="15" fill="#FF6C0C" text-anchor="middle" font-weight="600">stays active</text>
+
+  <!-- takeaway -->
+  <text x="320" y="330" font-size="14" fill="#2c2c2c" text-anchor="middle">Axin shields GSK3β from “off” signals sent by other pathways</text>
+</svg>

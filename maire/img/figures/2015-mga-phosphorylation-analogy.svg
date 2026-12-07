@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" font-family="Inter, -apple-system, 'Helvetica Neue', Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">A control board whose mix changes with sticky notes</title>
+  <desc id="d">Left: a control board with sliders set high on the first two channels. Right: with sticky notes added, the second and third channels are high instead.</desc>
+  <rect width="640" height="360" fill="#ffffff"/>
+  <rect x="16" y="16" width="296" height="268" rx="14" fill="#f3f3f3"/>
+  <rect x="328" y="16" width="296" height="268" rx="14" fill="#FFE3D1" fill-opacity="0.45"/>
+  <text x="164" y="46" font-size="16" font-weight="600" fill="#2c2c2c" text-anchor="middle">Plain control board</text>
+  <text x="476" y="46" font-size="16" font-weight="600" fill="#2c2c2c" text-anchor="middle">Sticky notes added</text>
+  <rect x="44" y="108" width="240" height="136" rx="12" fill="#ffffff" stroke="#666666" stroke-width="2.5"/>
+  <rect x="79" y="136" width="10" height="92" rx="5" fill="#f3f3f3" stroke="#bbbbbb" stroke-width="2"/>
+  <rect x="70" y="140" width="28" height="16" rx="5" fill="#FF6C0C" stroke="#2c2c2c" stroke-width="2"/>
+  <rect x="133" y="136" width="10" height="92" rx="5" fill="#f3f3f3" stroke="#bbbbbb" stroke-width="2"/>
+  <rect x="124" y="140" width="28" height="16" rx="5" fill="#FF6C0C" stroke="#2c2c2c" stroke-width="2"/>
+  <rect x="187" y="136" width="10" height="92" rx="5" fill="#f3f3f3" stroke="#bbbbbb" stroke-width="2"/>
+  <rect x="178" y="206" width="28" height="16" rx="5" fill="#bbbbbb" stroke="#2c2c2c" stroke-width="2"/>
+  <rect x="241" y="136" width="10" height="92" rx="5" fill="#f3f3f3" stroke="#bbbbbb" stroke-width="2"/>
+  <rect x="232" y="206" width="28" height="16" rx="5" fill="#bbbbbb" stroke="#2c2c2c" stroke-width="2"/>
+  <rect x="356" y="108" width="240" height="136" rx="12" fill="#ffffff" stroke="#666666" stroke-width="2.5"/>
+  <rect x="391" y="136" width="10" height="92" rx="5" fill="#f3f3f3" stroke="#bbbbbb" stroke-width="2"/>
+  <rect x="382" y="206" width="28" height="16" rx="5" fill="#bbbbbb" stroke="#2c2c2c" stroke-width="2"/>
+  <rect x="445" y="136" width="10" height="92" rx="5" fill="#f3f3f3" stroke="#bbbbbb" stroke-width="2"/>
+  <rect x="436" y="140" width="28" height="16" rx="5" fill="#FF6C0C" stroke="#2c2c2c" stroke-width="2"/>
+  <rect x="499" y="136" width="10" height="92" rx="5" fill="#f3f3f3" stroke="#bbbbbb" stroke-width="2"/>
+  <rect x="490" y="140" width="28" height="16" rx="5" fill="#FF6C0C" stroke="#2c2c2c" stroke-width="2"/>
+  <rect x="553" y="136" width="10" height="92" rx="5" fill="#f3f3f3" stroke="#bbbbbb" stroke-width="2"/>
+  <rect x="544" y="206" width="28" height="16" rx="5" fill="#bbbbbb" stroke="#2c2c2c" stroke-width="2"/>
+  <rect x="384" y="108" width="24" height="24" rx="3" fill="#D6ECEE" stroke="#2A7F86" stroke-width="2" transform="rotate(-9 396 120)"/>
+  <path d="M390 117 H402 M390 123 H399" stroke="#2A7F86" stroke-width="1.5" stroke-linecap="round" transform="rotate(-9 396 120)"/>
+  <rect x="492" y="108" width="24" height="24" rx="3" fill="#D6ECEE" stroke="#2A7F86" stroke-width="2" transform="rotate(8 504 120)"/>
+  <path d="M498 117 H510 M498 123 H507" stroke="#2A7F86" stroke-width="1.5" stroke-linecap="round" transform="rotate(8 504 120)"/>
+  <text x="164" y="272" font-size="13" font-weight="400" fill="#666666" text-anchor="middle">these channels are loud</text>
+  <text x="476" y="272" font-size="13" font-weight="600" fill="#FF6C0C" text-anchor="middle">a different mix is loud</text>
+  <text x="320" y="315" font-size="16" font-weight="600" fill="#2c2c2c" text-anchor="middle">Same board, different notes, different mix. Tags change which genes get turned up.</text>
+  <text x="320" y="342" font-size="13" font-weight="400" fill="#666666" text-anchor="middle">In the paper: the board is the protein Mga, the notes are chemical tags, and the channels are genes.</text>
+</svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" font-family="Inter, -apple-system, 'Helvetica Neue', Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">An original charging cable versus a look-alike that fits the same</title>
+  <desc id="d">Two phones, each plugged into a charger. Left: the original orange cable fits perfectly and the phone is fully charged in 1 hour. Right: a grey look-alike cable with exactly the same plug also fits perfectly, but the battery is nearly empty and would take about 6 weeks to fill, about 1000 times slower. Takeaway: fitting the same is not enough; only the real thing makes it work fast. In the paper, the phone is the enzyme GSK3 beta and the cable is the real phosphate tag versus a chemical look-alike.</desc>
+  <rect x="0" y="0" width="640" height="360" fill="#ffffff"/>
+  <g transform="translate(0 0)">
+  <rect x="16" y="16" width="296" height="272" rx="12" fill="#f3f3f3"/>
+  <text x="164" y="46" text-anchor="middle" font-size="17" font-weight="600" fill="#2c2c2c">Original cable</text>
+  <rect x="40" y="66" width="80" height="144" rx="13" fill="#2c2c2c"/>
+  <rect x="46" y="78" width="68" height="120" rx="5" fill="#ffffff"/>
+  <rect x="70" y="70" width="20" height="3" rx="1.5" fill="#666666"/>
+  <rect x="73" y="96" width="14" height="6" rx="1.5" fill="#666666"/>
+  <rect x="62" y="101" width="36" height="78" rx="5" fill="#ffffff" stroke="#666666" stroke-width="3"/>
+  <rect x="66" y="105" width="28" height="70" rx="2" fill="#FF6C0C"/>
+  <path d="M83 114 L71 142 H79 L76 166 L89 136 H81 Z" fill="#ffffff"/>
+  <rect x="68" y="210" width="24" height="20" rx="4" fill="#FF6C0C" stroke="#FF6C0C" stroke-width="1.5"/>
+  <path d="M80 230 V246 Q80 262 96 262 H140" fill="none" stroke="#FF6C0C" stroke-width="6" stroke-linecap="round"/>
+  <rect x="140" y="244" width="40" height="36" rx="6" fill="#FF6C0C" stroke="#FF6C0C" stroke-width="1.5"/>
+  <rect x="180" y="252" width="12" height="5" rx="1" fill="#666666"/><rect x="180" y="267" width="12" height="5" rx="1" fill="#666666"/>
+  <path d="M148 92 l6 6 l11 -13" fill="none" stroke="#2A7F86" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="174" y="98" font-size="15" font-weight="600" fill="#2A7F86">Fits perfectly</text>
+  <text x="148" y="138" font-size="14" fill="#666666">Full charge in</text>
+  <text x="148" y="172" font-size="30" font-weight="700" fill="#FF6C0C">1 hour</text>
+  <text x="148" y="200" font-size="15" font-weight="600" fill="#2c2c2c">Charges fast</text>
+  </g>
+  <g transform="translate(312 0)">
+  <rect x="16" y="16" width="296" height="272" rx="12" fill="#f3f3f3"/>
+  <text x="164" y="46" text-anchor="middle" font-size="17" font-weight="600" fill="#2c2c2c">Look-alike cable</text>
+  <rect x="40" y="66" width="80" height="144" rx="13" fill="#2c2c2c"/>
+  <rect x="46" y="78" width="68" height="120" rx="5" fill="#ffffff"/>
+  <rect x="70" y="70" width="20" height="3" rx="1.5" fill="#666666"/>
+  <rect x="73" y="96" width="14" height="6" rx="1.5" fill="#666666"/>
+  <rect x="62" y="101" width="36" height="78" rx="5" fill="#ffffff" stroke="#666666" stroke-width="3"/>
+  <rect x="66" y="168" width="28" height="7" rx="2" fill="#C0392B"/>
+  <path d="M83 114 L71 142 H79 L76 162 L89 136 H81 Z" fill="none" stroke="#bbbbbb" stroke-width="2" stroke-linejoin="round"/>
+  <rect x="68" y="210" width="24" height="20" rx="4" fill="#bbbbbb" stroke="#666666" stroke-width="1.5"/>
+  <path d="M80 230 V246 Q80 262 96 262 H140" fill="none" stroke="#666666" stroke-width="6" stroke-linecap="round"/>
+  <path d="M80 230 V246 Q80 262 96 262 H140" fill="none" stroke="#bbbbbb" stroke-width="3" stroke-linecap="round"/>
+  <rect x="140" y="244" width="40" height="36" rx="6" fill="#bbbbbb" stroke="#666666" stroke-width="1.5"/>
+  <rect x="180" y="252" width="12" height="5" rx="1" fill="#666666"/><rect x="180" y="267" width="12" height="5" rx="1" fill="#666666"/>
+  <path d="M148 92 l6 6 l11 -13" fill="none" stroke="#2A7F86" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="174" y="98" font-size="15" font-weight="600" fill="#2A7F86">Fits perfectly</text>
+  <text x="148" y="138" font-size="14" fill="#666666">Full charge in</text>
+  <text x="148" y="172" font-size="30" font-weight="700" fill="#C0392B">~6 weeks</text>
+  <text x="148" y="200" font-size="15" font-weight="600" fill="#C0392B">1000x slower</text>
+  </g>
+  <text x="320" y="318" text-anchor="middle" font-size="16" font-weight="600" fill="#2c2c2c">Same perfect fit, but only the real one gets the job done fast</text>
+  <text x="320" y="344" text-anchor="middle" font-size="13" fill="#666666">In the paper: the phone is the enzyme GSK3&#946;; the plug is a real phosphate tag vs. a chemical look-alike</text>
+</svg>

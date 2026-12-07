@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" font-family="Inter, -apple-system, 'Helvetica Neue', Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">A reserved spot keeps a busy barista on your order</title>
+  <desc id="d">Two cafe scenes with the same barista working at the same speed. Left: a crowd presses at the counter and she is busy making everyone else's drinks, so your order waits. Right: a reserved sign holds your spot, the other customers are kept out, and your drink is handed straight to you.</desc>
+  <defs>
+    <g id="person">
+      <circle cx="0" cy="0" r="9"/>
+      <path d="M-14,31 Q-14,14 0,14 Q14,14 14,31 Z"/>
+    </g>
+    <g id="cup">
+      <path d="M-8,-10 L8,-10 L6,8 L-6,8 Z"/>
+      <path d="M8,-6 Q15,-3 7,3" fill="none"/>
+    </g>
+    <g id="barista">
+      <circle cx="0" cy="0" r="12" fill="#D6ECEE" stroke="#2A7F86" stroke-width="2"/>
+      <path d="M-22,48 Q-22,20 0,20 Q22,20 22,48 Z" fill="#D6ECEE" stroke="#2A7F86" stroke-width="2"/>
+      <path d="M-9,26 L9,26 L9,48 L-9,48 Z" fill="#2A7F86"/>
+    </g>
+    <g id="watch">
+      <circle cx="0" cy="0" r="7" fill="#ffffff" stroke="#2A7F86" stroke-width="2"/>
+      <rect x="-2" y="-11" width="4" height="3" fill="#2A7F86"/>
+      <path d="M0,0 L0,-4 M0,0 L3,2" stroke="#2A7F86" stroke-width="1.6" stroke-linecap="round"/>
+    </g>
+  </defs>
+  <rect width="640" height="360" fill="#ffffff"/>
+
+  <!-- Panels -->
+  <rect x="16" y="16" width="294" height="282" rx="14" fill="#f3f3f3"/>
+  <rect x="330" y="16" width="294" height="282" rx="14" fill="#f3f3f3"/>
+  <text x="163" y="44" text-anchor="middle" font-size="16" font-weight="700" fill="#2c2c2c">Packed cafe</text>
+  <text x="477" y="44" text-anchor="middle" font-size="16" font-weight="700" fill="#2c2c2c">Packed cafe + reserved spot</text>
+
+  <!-- speed badges (identical) -->
+  <g>
+    <rect x="88" y="56" width="150" height="24" rx="12" fill="#ffffff" stroke="#2A7F86" stroke-width="1.5"/>
+    <use href="#watch" x="104" y="69"/>
+    <text x="118" y="73" font-size="13" font-weight="600" fill="#2A7F86">1 drink a minute</text>
+  </g>
+  <g>
+    <rect x="402" y="56" width="150" height="24" rx="12" fill="#ffffff" stroke="#2A7F86" stroke-width="1.5"/>
+    <use href="#watch" x="418" y="69"/>
+    <text x="432" y="73" font-size="13" font-weight="600" fill="#2A7F86">1 drink a minute</text>
+  </g>
+
+  <!-- LEFT -->
+  <use href="#barista" x="163" y="104"/>
+  <rect x="32" y="152" width="262" height="14" rx="5" fill="#bbbbbb"/>
+  <!-- drinks for other people on the counter -->
+  <g fill="#ffffff" stroke="#666666" stroke-width="2">
+    <use href="#cup" x="60" y="142"/>
+    <use href="#cup" x="96" y="142"/>
+    <use href="#cup" x="230" y="142"/>
+    <use href="#cup" x="266" y="142"/>
+  </g>
+  <!-- crowd pushing at the counter -->
+  <g fill="#ffffff" stroke="#bbbbbb" stroke-width="2">
+    <use href="#person" x="52" y="188"/>
+    <use href="#person" x="92" y="188"/>
+    <use href="#person" x="132" y="188"/>
+    <use href="#person" x="194" y="188"/>
+    <use href="#person" x="234" y="188"/>
+    <use href="#person" x="274" y="188"/>
+  </g>
+  <!-- you, stuck at the back -->
+  <use href="#person" x="163" y="212" fill="#FFE3D1" stroke="#FF6C0C" stroke-width="2"/>
+  <text x="163" y="266" text-anchor="middle" font-size="14" font-weight="600" fill="#2c2c2c">She&#8217;s making everyone else&#8217;s drinks</text>
+  <text x="163" y="284" text-anchor="middle" font-size="14" fill="#C0392B">Your order waits</text>
+
+  <!-- RIGHT -->
+  <use href="#barista" x="452" y="104"/>
+  <rect x="346" y="152" width="262" height="14" rx="5" fill="#bbbbbb"/>
+  <!-- your drink, handed over -->
+  <use href="#cup" x="500" y="142" fill="#FF6C0C" stroke="#FF6C0C" stroke-width="2"/>
+  <path d="M496,126 Q493,121 497,116 M504,126 Q501,121 505,116" fill="none" stroke="#bbbbbb" stroke-width="1.5" stroke-linecap="round"/>
+  <!-- reserved tent card -->
+  <path d="M520,152 L528,120 L596,120 L604,152 Z" fill="#FFE3D1" stroke="#FF6C0C" stroke-width="2"/>
+  <text x="562" y="141" text-anchor="middle" font-size="13" font-weight="700" fill="#FF6C0C">RESERVED</text>
+  <!-- you, at your spot -->
+  <use href="#person" x="556" y="188" fill="#FFE3D1" stroke="#FF6C0C" stroke-width="2"/>
+  <!-- others kept out -->
+  <g fill="#ffffff" stroke="#bbbbbb" stroke-width="2">
+    <use href="#person" x="364" y="200"/>
+    <use href="#person" x="402" y="200"/>
+  </g>
+  <g transform="translate(450,212)">
+    <circle r="13" fill="#ffffff" stroke="#C0392B" stroke-width="3"/>
+    <path d="M-7,0 L7,0" stroke="#C0392B" stroke-width="3.5" stroke-linecap="round"/>
+  </g>
+  <text x="477" y="266" text-anchor="middle" font-size="14" font-weight="600" fill="#2c2c2c">No one else can grab her attention</text>
+  <text x="477" y="284" text-anchor="middle" font-size="14" fill="#FF6C0C" font-weight="600">Your drink gets made</text>
+
+  <!-- Takeaway -->
+  <text x="320" y="322" text-anchor="middle" font-size="16" font-weight="600" fill="#2c2c2c">Same barista, same speed. The reservation just keeps others from cutting in.</text>
+  <text x="320" y="346" text-anchor="middle" font-size="13" fill="#666666">In the paper: the barista is a shared enzyme (GSK3&#946;); the reserved spot is a helper protein (Axin)</text>
+</svg>

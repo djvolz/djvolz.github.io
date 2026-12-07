@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-labelledby="t d" font-family="Inter, -apple-system, 'Helvetica Neue', Arial, sans-serif">
+  <title id="t">Using combinatorial BMP signals to control cardiac differentiation</title>
+  <desc id="d">Three panels. Left: today, a single BMP4 signal turns a stem cell into a heart cell, but the result is sensitive to dose. Middle: in the body, several different BMP ligands bind several different receptors in a many-to-many pattern, forming a combinatorial code. Right: the goal is a predictive model of that code, used to steer stem cells into heart cells more precisely.</desc>
+
+  <rect x="0" y="0" width="640" height="360" fill="#ffffff"/>
+
+  <!-- Panel backgrounds -->
+  <rect x="16" y="16" width="192" height="288" rx="14" fill="#f3f3f3"/>
+  <rect x="224" y="16" width="192" height="288" rx="14" fill="#f3f3f3"/>
+  <rect x="432" y="16" width="192" height="288" rx="14" fill="#FFE3D1" stroke="#FF6C0C" stroke-width="1.5"/>
+
+  <!-- Between-panel chevrons -->
+  <path d="M213 154 l6 6 l-6 6" fill="none" stroke="#bbbbbb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M421 154 l6 6 l-6 6" fill="none" stroke="#bbbbbb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- ============ Panel 1: Today ============ -->
+  <text x="112" y="44" text-anchor="middle" font-size="15" font-weight="700" fill="#2c2c2c">Today: BMP4 alone</text>
+  <!-- single ligand -->
+  <circle cx="112" cy="80" r="10" fill="#2A7F86"/>
+  <!-- arrow ligand -> stem cell -->
+  <line x1="112" y1="96" x2="112" y2="114" stroke="#2c2c2c" stroke-width="2" stroke-linecap="round"/>
+  <path d="M106 112 L112 121 L118 112 Z" fill="#2c2c2c"/>
+  <!-- stem cell -->
+  <circle cx="112" cy="154" r="28" fill="#ffffff" stroke="#666666" stroke-width="2"/>
+  <circle cx="116" cy="152" r="10" fill="#D6ECEE" stroke="#2A7F86" stroke-width="1.5"/>
+  <!-- arrow stem -> heart cell -->
+  <line x1="112" y1="188" x2="112" y2="206" stroke="#2c2c2c" stroke-width="2" stroke-linecap="round"/>
+  <path d="M106 204 L112 213 L118 204 Z" fill="#2c2c2c"/>
+  <!-- heart cell (cardiomyocyte) -->
+  <g>
+    <rect x="72" y="222" width="80" height="30" rx="14" fill="#ffffff" stroke="#C0392B" stroke-width="2"/>
+    <g stroke="#C0392B" stroke-width="1.5" stroke-linecap="round" opacity="0.7">
+      <line x1="90" y1="229" x2="90" y2="245"/>
+      <line x1="102" y1="229" x2="102" y2="245"/>
+      <line x1="122" y1="229" x2="122" y2="245"/>
+      <line x1="134" y1="229" x2="134" y2="245"/>
+    </g>
+    <ellipse cx="112" cy="237" rx="6" ry="4" fill="#C0392B"/>
+  </g>
+  <text x="112" y="284" text-anchor="middle" font-size="13" fill="#666666">dose-sensitive</text>
+
+  <!-- ============ Panel 2: In the body ============ -->
+  <text x="320" y="44" text-anchor="middle" font-size="15" font-weight="700" fill="#2c2c2c">In the body</text>
+  <!-- many-to-many binding lines -->
+  <g stroke="#bbbbbb" stroke-width="1.5" stroke-dasharray="3 3" fill="none">
+    <line x1="272" y1="92" x2="286" y2="142"/>
+    <line x1="272" y1="92" x2="354" y2="142"/>
+    <line x1="320" y1="94" x2="286" y2="142"/>
+    <line x1="320" y1="94" x2="354" y2="142"/>
+    <line x1="368" y1="92" x2="286" y2="142"/>
+    <line x1="368" y1="92" x2="354" y2="142"/>
+  </g>
+  <!-- ligands: three different shapes -->
+  <circle cx="272" cy="80" r="10" fill="#2A7F86"/>
+  <path d="M320 69 L331 90 L309 90 Z" fill="#666666" stroke="#666666" stroke-width="1.5" stroke-linejoin="round"/>
+  <rect x="358" y="70" width="20" height="20" rx="4" fill="#D6ECEE" stroke="#2A7F86" stroke-width="2"/>
+  <!-- cell -->
+  <rect x="244" y="170" width="152" height="84" rx="22" fill="#ffffff" stroke="#666666" stroke-width="2"/>
+  <circle cx="320" cy="216" r="14" fill="#D6ECEE" stroke="#2A7F86" stroke-width="1.5"/>
+  <!-- receptors (U shapes) on membrane -->
+  <path d="M278 144 v16 q0 8 8 8 q8 0 8 -8 v-16" fill="none" stroke="#2A7F86" stroke-width="3" stroke-linecap="round"/>
+  <line x1="286" y1="168" x2="286" y2="182" stroke="#2A7F86" stroke-width="3" stroke-linecap="round"/>
+  <path d="M346 144 v16 q0 8 8 8 q8 0 8 -8 v-16" fill="none" stroke="#2c2c2c" stroke-width="3" stroke-linecap="round"/>
+  <line x1="354" y1="168" x2="354" y2="182" stroke="#2c2c2c" stroke-width="3" stroke-linecap="round"/>
+  <text x="320" y="284" text-anchor="middle" font-size="13" fill="#666666">many ligands × receptors</text>
+
+  <!-- ============ Panel 3: Goal ============ -->
+  <text x="528" y="44" text-anchor="middle" font-size="15" font-weight="700" fill="#FF6C0C">Goal: model the code</text>
+  <!-- model grid: ligand combos x receptors -->
+  <g stroke="#FF6C0C" stroke-width="1.5">
+    <rect x="488" y="62" width="20" height="16" rx="3" fill="#FF6C0C"/>
+    <rect x="508" y="62" width="20" height="16" rx="3" fill="#ffffff"/>
+    <rect x="528" y="62" width="20" height="16" rx="3" fill="#FFE3D1"/>
+    <rect x="548" y="62" width="20" height="16" rx="3" fill="#FF6C0C"/>
+    <rect x="488" y="78" width="20" height="16" rx="3" fill="#FFE3D1"/>
+    <rect x="508" y="78" width="20" height="16" rx="3" fill="#FF6C0C"/>
+    <rect x="528" y="78" width="20" height="16" rx="3" fill="#ffffff"/>
+    <rect x="548" y="78" width="20" height="16" rx="3" fill="#FFE3D1"/>
+    <rect x="488" y="94" width="20" height="16" rx="3" fill="#ffffff"/>
+    <rect x="508" y="94" width="20" height="16" rx="3" fill="#FFE3D1"/>
+    <rect x="528" y="94" width="20" height="16" rx="3" fill="#FF6C0C"/>
+    <rect x="548" y="94" width="20" height="16" rx="3" fill="#ffffff"/>
+  </g>
+  <!-- arrow model -> stem cell -->
+  <line x1="528" y1="118" x2="528" y2="130" stroke="#FF6C0C" stroke-width="2" stroke-linecap="round"/>
+  <path d="M522 128 L528 137 L534 128 Z" fill="#FF6C0C"/>
+  <!-- stem cell -->
+  <circle cx="528" cy="166" r="24" fill="#ffffff" stroke="#666666" stroke-width="2"/>
+  <circle cx="532" cy="164" r="9" fill="#D6ECEE" stroke="#2A7F86" stroke-width="1.5"/>
+  <!-- arrow stem -> heart -->
+  <line x1="528" y1="196" x2="528" y2="206" stroke="#FF6C0C" stroke-width="2" stroke-linecap="round"/>
+  <path d="M522 204 L528 213 L534 204 Z" fill="#FF6C0C"/>
+  <!-- heart cell -->
+  <g>
+    <rect x="488" y="222" width="80" height="30" rx="14" fill="#ffffff" stroke="#C0392B" stroke-width="2"/>
+    <g stroke="#C0392B" stroke-width="1.5" stroke-linecap="round" opacity="0.7">
+      <line x1="506" y1="229" x2="506" y2="245"/>
+      <line x1="518" y1="229" x2="518" y2="245"/>
+      <line x1="538" y1="229" x2="538" y2="245"/>
+      <line x1="550" y1="229" x2="550" y2="245"/>
+    </g>
+    <ellipse cx="528" cy="237" rx="6" ry="4" fill="#C0392B"/>
+  </g>
+  <text x="528" y="284" text-anchor="middle" font-size="13" font-weight="600" fill="#2c2c2c">more precise control</text>
+
+  <!-- Takeaway -->
+  <text x="320" y="336" text-anchor="middle" font-size="14" fill="#2c2c2c">Decode BMP signal combinations to steer stem cells into heart cells</text>
+</svg>
