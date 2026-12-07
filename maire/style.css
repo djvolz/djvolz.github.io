@@ -564,7 +564,7 @@ button.viz-toggle::before {
     z-index: 150;
     left: 0;
     top: 0;
-    width: 500px;
+    width: min(500px, calc(100vw - 32px));
     padding: 0.75rem;
     background: #fff;
     border: 1px solid var(--border-color);

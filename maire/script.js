@@ -66,17 +66,26 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // ----- "Explain it simply" mode -----
     // Off by default; remembered per browser; ?simple=1 in the URL turns it on (handy for sharing).
+    // A value from the URL applies to this visit only: it is never saved, and toggling drops it
+    // from the address so a reload keeps the reader's choice.
     const toggle = document.getElementById('simple-toggle');
-    const setSimple = (on) => {
+    const applySimple = (on) => {
         document.body.classList.toggle('simple-mode', on);
         toggle.checked = on;
-        try { localStorage.setItem('simple-mode', on ? '1' : '0'); } catch (e) { /* private mode */ }
     };
     const fromUrl = new URLSearchParams(location.search).get('simple');
     let stored = null;
     try { stored = localStorage.getItem('simple-mode'); } catch (e) { /* ignore */ }
-    setSimple(fromUrl === '1' || (fromUrl === null && stored === '1'));
-    toggle.addEventListener('change', () => setSimple(toggle.checked));
+    applySimple(fromUrl === '1' || (fromUrl === null && stored === '1'));
+    toggle.addEventListener('change', () => {
+        applySimple(toggle.checked);
+        try { localStorage.setItem('simple-mode', toggle.checked ? '1' : '0'); } catch (e) { /* private mode */ }
+        const url = new URL(location.href);
+        if (url.searchParams.has('simple')) {
+            url.searchParams.delete('simple');
+            history.replaceState(history.state, '', url);
+        }
+    });
     const isSimple = () => document.body.classList.contains('simple-mode');
 
     // ----- Visual summaries -----
@@ -124,7 +133,10 @@ document.addEventListener('DOMContentLoaded', () => {
 
     lbFlip.addEventListener('click', () => showInLightbox(lbViz, lbFlip.dataset.simple !== '1'));
     lightbox.querySelector('.lightbox-close').addEventListener('click', () => lightbox.close());
+    // Close on a backdrop click only. Clicks on content inside the dialog (including keyboard
+    // "clicks", which report clientX/Y of 0,0) have a different target and are ignored.
     lightbox.addEventListener('click', (e) => {
+        if (e.target !== lightbox) return;
         const r = lightbox.getBoundingClientRect();
         const outside = e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
         if (outside) lightbox.close();
