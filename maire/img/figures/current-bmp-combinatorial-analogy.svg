@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-labelledby="t d" font-family="Inter, -apple-system, 'Helvetica Neue', Arial, sans-serif">
+  <title id="t">Family version: finding the recipe for heart cells</title>
+  <desc id="d">A cooking analogy in two panels. Left: today labs use a single ingredient, adding more or less of it, and only some of the cells in the dish become heart cells. Right: in the body, cells get a recipe of several ingredients mixed together; the goal is the recipe that reliably turns the cells into heart cells.</desc>
+  <rect x="0" y="0" width="640" height="360" fill="#ffffff"/>
+  <rect x="16" y="16" width="296" height="282" rx="14" fill="#f3f3f3"/>
+  <rect x="328" y="16" width="296" height="282" rx="14" fill="#FFE3D1" stroke="#FF6C0C" stroke-width="1.5"/>
+  <text x="164" y="45" text-anchor="middle" font-size="16" font-weight="700" fill="#2c2c2c">Today: one ingredient</text>
+  <text x="476" y="45" text-anchor="middle" font-size="16" font-weight="700" fill="#2c2c2c">Goal: the right recipe</text>
+  <rect x="120.0" y="62" width="48" height="12" rx="3" fill="#666666"/>
+  <rect x="116.0" y="74" width="56" height="70" rx="12" fill="#ffffff" stroke="#2A7F86" stroke-width="2"/>
+  <path d="M118.0 102 H170.0 V132 a10 10 0 0 1 -10 10 H128.0 a10 10 0 0 1 -10 -10 Z" fill="#2A7F86" opacity="0.85"/>
+  <rect x="127" y="84" width="34" height="13" rx="3" fill="#D6ECEE"/>
+  <g fill="#666666" font-size="13">
+    <path d="M190 84 l8 -10 l8 10 Z" fill="#2A7F86"/><text x="212" y="84">more</text>
+    <path d="M190 118 l8 10 l8 -10 Z" fill="#2A7F86"/><text x="212" y="128">less</text>
+  </g>
+  <text x="164" y="168" text-anchor="middle" font-size="14" fill="#666666">just add more or less of it</text>
+  <rect x="376.0" y="62" width="44" height="12" rx="3" fill="#666666"/>
+  <rect x="372.0" y="74" width="52" height="70" rx="12" fill="#ffffff" stroke="#2A7F86" stroke-width="2"/>
+  <path d="M374.0 102 H422.0 V132 a10 10 0 0 1 -10 10 H384.0 a10 10 0 0 1 -10 -10 Z" fill="#2A7F86" opacity="0.85"/>
+  <rect x="381" y="84" width="34" height="13" rx="3" fill="#D6ECEE"/>
+  <rect x="454.0" y="62" width="44" height="12" rx="3" fill="#666666"/>
+  <rect x="450.0" y="74" width="52" height="70" rx="12" fill="#ffffff" stroke="#FF6C0C" stroke-width="2"/>
+  <path d="M452.0 102 H500.0 V132 a10 10 0 0 1 -10 10 H462.0 a10 10 0 0 1 -10 -10 Z" fill="#FF6C0C" opacity="0.85"/>
+  <rect x="459" y="84" width="34" height="13" rx="3" fill="#FFE3D1"/>
+  <rect x="532.0" y="62" width="44" height="12" rx="3" fill="#666666"/>
+  <rect x="528.0" y="74" width="52" height="70" rx="12" fill="#ffffff" stroke="#666666" stroke-width="2"/>
+  <path d="M530.0 102 H578.0 V132 a10 10 0 0 1 -10 10 H540.0 a10 10 0 0 1 -10 -10 Z" fill="#666666" opacity="0.85"/>
+  <rect x="537" y="84" width="34" height="13" rx="3" fill="#f3f3f3"/>
+  <g fill="#666666" font-size="20" font-weight="700" text-anchor="middle"><text x="437" y="117">+</text><text x="515" y="117">+</text></g>
+  <text x="476" y="168" text-anchor="middle" font-size="14" fill="#666666">several ingredients, mixed just right</text>
+  <line x1="164" y1="178" x2="164" y2="192" stroke="#666666" stroke-width="2.5" stroke-linecap="round"/><path d="M157 190 L164 199 L171 190 Z" fill="#666666"/>
+  <line x1="476" y1="178" x2="476" y2="192" stroke="#666666" stroke-width="2.5" stroke-linecap="round"/><path d="M469 190 L476 199 L483 190 Z" fill="#666666"/>
+  <rect x="54" y="206" width="220" height="50" rx="25" fill="#ffffff" stroke="#bbbbbb" stroke-width="2"/>
+  <rect x="366" y="206" width="220" height="50" rx="25" fill="#ffffff" stroke="#bbbbbb" stroke-width="2"/>
+  <circle cx="92" cy="231" r="11" fill="#ffffff" stroke="#bbbbbb" stroke-width="2"/><circle cx="94" cy="230" r="3.5" fill="#bbbbbb"/>
+  <path d="M128 241.8 C111.1 231.3 116.3 218.3 128 226.2 C139.7 218.3 144.9 231.3 128 241.8 Z" fill="#FF6C0C" stroke="#FF6C0C" stroke-width="1.5" stroke-linejoin="round"/>
+  <circle cx="164" cy="231" r="11" fill="#ffffff" stroke="#bbbbbb" stroke-width="2"/><circle cx="166" cy="230" r="3.5" fill="#bbbbbb"/>
+  <path d="M200 241.8 C183.1 231.3 188.3 218.3 200 226.2 C211.7 218.3 216.9 231.3 200 241.8 Z" fill="#FF6C0C" stroke="#FF6C0C" stroke-width="1.5" stroke-linejoin="round"/>
+  <circle cx="236" cy="231" r="11" fill="#ffffff" stroke="#bbbbbb" stroke-width="2"/><circle cx="238" cy="230" r="3.5" fill="#bbbbbb"/>
+  <path d="M404 241.8 C387.1 231.3 392.3 218.3 404 226.2 C415.7 218.3 420.9 231.3 404 241.8 Z" fill="#FF6C0C" stroke="#FF6C0C" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M440 241.8 C423.1 231.3 428.3 218.3 440 226.2 C451.7 218.3 456.9 231.3 440 241.8 Z" fill="#FF6C0C" stroke="#FF6C0C" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M476 241.8 C459.1 231.3 464.3 218.3 476 226.2 C487.7 218.3 492.9 231.3 476 241.8 Z" fill="#FF6C0C" stroke="#FF6C0C" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M512 241.8 C495.1 231.3 500.3 218.3 512 226.2 C523.7 218.3 528.9 231.3 512 241.8 Z" fill="#FF6C0C" stroke="#FF6C0C" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M548 241.8 C531.1 231.3 536.3 218.3 548 226.2 C559.7 218.3 564.9 231.3 548 241.8 Z" fill="#FF6C0C" stroke="#FF6C0C" stroke-width="1.5" stroke-linejoin="round"/>
+  <text x="164" y="282" text-anchor="middle" font-size="14" font-weight="600" fill="#666666">only some become heart cells</text>
+  <text x="476" y="282" text-anchor="middle" font-size="14" font-weight="700" fill="#FF6C0C">heart cells, reliably</text>
+  <text x="320" y="326" text-anchor="middle" font-size="16" font-weight="600" fill="#2c2c2c">In the body, cells follow recipes. IShe is finding the one for heart cells.#8217;m working out the one for heart cells.</text>
+  <text x="320" y="348" text-anchor="middle" font-size="13" fill="#666666">In the research: the ingredients are signals called BMPs, added to stem cells</text>
+</svg>

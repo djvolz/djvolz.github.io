@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" font-family="Inter, -apple-system, 'Helvetica Neue', Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">A thirsty bacterium with and without a straw</title>
+  <desc id="d">Left: a happy bacterium uses a straw to sip the last drops of zinc from a nearly empty glass. Right: the same bacterium has lost its straw, cannot reach the zinc and looks sad.</desc>
+  <rect width="640" height="360" fill="#ffffff"/>
+  <rect x="16" y="16" width="296" height="268" rx="14" fill="#f3f3f3"/>
+  <rect x="328" y="16" width="296" height="268" rx="14" fill="#FFE3D1" fill-opacity="0.45"/>
+  <text x="164" y="46" font-size="16" font-weight="600" fill="#2c2c2c" text-anchor="middle">With a straw</text>
+  <text x="476" y="46" font-size="16" font-weight="600" fill="#2c2c2c" text-anchor="middle">No straw</text>
+  <path d="M206 120 L280 120 L272 232 L214 232 Z" fill="#ffffff" stroke="#666666" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M213 212 L273 212 L272 232 L214 232 Z" fill="#D6ECEE" stroke="#2A7F86" stroke-width="2" stroke-linejoin="round"/>
+  <circle cx="88" cy="170" r="40" fill="#FFE3D1" stroke="#FF6C0C" stroke-width="2.5"/>
+  <circle cx="74" cy="162" r="4" fill="#2c2c2c"/><circle cx="102" cy="162" r="4" fill="#2c2c2c"/>
+  <path d="M74 180 Q88 194 102 180" fill="none" stroke="#2c2c2c" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M128 164 L214 164 L240 222" fill="none" stroke="#FF6C0C" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M128 164 L214 164 L240 222" fill="none" stroke="#FFE3D1" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="243" y="106" font-size="12" font-weight="500" fill="#2A7F86" text-anchor="middle">the last drops of zinc</text>
+  <text x="164" y="258" font-size="16" font-weight="600" fill="#FF6C0C" text-anchor="middle">Sips the scarce zinc</text>
+  <text x="164" y="278" font-size="13" font-weight="400" fill="#666666" text-anchor="middle">and stays healthy</text>
+  <path d="M518 120 L592 120 L584 232 L526 232 Z" fill="#ffffff" stroke="#666666" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M525 212 L585 212 L584 232 L526 232 Z" fill="#D6ECEE" stroke="#2A7F86" stroke-width="2" stroke-linejoin="round"/>
+  <circle cx="400" cy="170" r="40" fill="#f3f3f3" stroke="#666666" stroke-width="2.5"/>
+  <circle cx="386" cy="162" r="4" fill="#2c2c2c"/><circle cx="414" cy="162" r="4" fill="#2c2c2c"/>
+  <path d="M388 192 Q400 180 412 192" fill="none" stroke="#2c2c2c" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M440 214 L462 206" fill="none" stroke="#bbbbbb" stroke-width="9" stroke-linecap="round"/>
+  <path d="M440 214 L462 206" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
+  <path d="M464 220 L486 226" fill="none" stroke="#bbbbbb" stroke-width="9" stroke-linecap="round" opacity="0.0"/>
+  <text x="555" y="106" font-size="12" font-weight="500" fill="#2A7F86" text-anchor="middle">zinc is right there, but…</text>
+  <path d="M502 160 L516 148 M502 148 L516 160" stroke="#C0392B" stroke-width="3" stroke-linecap="round"/>
+  <text x="476" y="258" font-size="16" font-weight="600" fill="#C0392B" text-anchor="middle">Can’t reach it</text>
+  <text x="476" y="278" font-size="13" font-weight="400" fill="#666666" text-anchor="middle">and goes thirsty</text>
+  <text x="320" y="315" font-size="16" font-weight="600" fill="#2c2c2c" text-anchor="middle">The straw is the bacteria’s way in. Take it away and they struggle to survive in the body.</text>
+  <text x="320" y="342" font-size="13" font-weight="400" fill="#666666" text-anchor="middle">In the paper: the straw is the zinc importer AdcABC; the glass is the host’s small zinc supply.</text>
+</svg>

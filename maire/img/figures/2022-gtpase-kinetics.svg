@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" font-family="Inter, -apple-system, 'Helvetica Neue', Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Mutations tune the speed of a GTPase switch cycle</title>
+  <desc id="d">A Ran/Gsp1 protein carries a mutation at a partner-binding interface. A dashed arrow shows the mutation changing the switch cycle, in which a GEF turns Ran-GDP (off) into Ran-GTP (on) and a GAP triggers hydrolysis back to the off state, releasing phosphate. The altered cycle speed in turn affects several cell processes.</desc>
+  <defs>
+    <marker id="aT" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2A7F86"/></marker>
+    <marker id="aO" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#FF6C0C"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#666666"/></marker>
+  </defs>
+  <rect width="640" height="360" fill="#ffffff"/>
+
+  <!-- Left: Ran/Gsp1 with interface mutation -->
+  <circle cx="92" cy="96" r="22" fill="#f3f3f3" stroke="#bbbbbb" stroke-width="1.5"/>
+  <ellipse cx="92" cy="160" rx="54" ry="42" fill="#D6ECEE" stroke="#2A7F86" stroke-width="2"/>
+  <text x="92" y="165" font-size="14" fill="#2A7F86" text-anchor="middle" font-weight="600">Ran</text>
+  <path d="M92 108 l3.5 7.2 7.9 1.1 -5.7 5.6 1.3 7.9 -7 -3.7 -7 3.7 1.3 -7.9 -5.7 -5.6 7.9 -1.1 z" fill="#FF6C0C" stroke="#ffffff" stroke-width="1"/>
+  <text x="92" y="232" font-size="14" fill="#2c2c2c" text-anchor="middle">Interface</text>
+  <text x="92" y="250" font-size="14" fill="#2c2c2c" text-anchor="middle">mutation</text>
+
+  <!-- Mutation tunes the cycle -->
+  <path d="M152 160 L204 160" stroke="#FF6C0C" stroke-width="2" stroke-dasharray="5 4" fill="none" marker-end="url(#aO)"/>
+
+  <!-- Center: switch cycle -->
+  <rect x="212" y="44" width="276" height="232" rx="18" fill="none" stroke="#bbbbbb" stroke-width="1.5"/>
+  <rect x="226" y="143" width="92" height="34" rx="17" fill="#f3f3f3" stroke="#bbbbbb" stroke-width="1.5"/>
+  <text x="272" y="165" font-size="14" fill="#666666" text-anchor="middle">Ran-GDP</text>
+  <rect x="382" y="143" width="92" height="34" rx="17" fill="#FFE3D1" stroke="#FF6C0C" stroke-width="2"/>
+  <text x="428" y="165" font-size="14" fill="#2c2c2c" text-anchor="middle" font-weight="600">Ran-GTP</text>
+
+  <path d="M278 138 C300 86, 400 86, 422 136" stroke="#FF6C0C" stroke-width="2" fill="none" marker-end="url(#aO)"/>
+  <text x="350" y="84" font-size="15" fill="#2A7F86" text-anchor="middle" font-weight="600">GEF</text>
+  <path d="M422 182 C400 234, 300 234, 280 184" stroke="#FF6C0C" stroke-width="2" fill="none" marker-end="url(#aO)"/>
+  <text x="350" y="252" font-size="15" fill="#2A7F86" text-anchor="middle" font-weight="600">GAP</text>
+  <!-- phosphate released -->
+  <path d="M384 220 L402 240" stroke="#666666" stroke-width="1.5" fill="none" marker-end="url(#aG)"/>
+  <circle cx="414" cy="251" r="10" fill="#ffffff" stroke="#666666" stroke-width="1.5"/>
+  <text x="414" y="255.5" font-size="12" fill="#666666" text-anchor="middle" font-weight="600">P</text>
+
+  <!-- Right: cell processes -->
+  <path d="M490 160 L526 160" stroke="#666666" stroke-width="2" fill="none" marker-end="url(#aG)"/>
+  <rect x="534" y="100" width="76" height="30" rx="10" fill="#FFE3D1" stroke="#FF6C0C" stroke-width="1.5"/>
+  <rect x="534" y="145" width="76" height="30" rx="10" fill="#f3f3f3" stroke="#bbbbbb" stroke-width="1.5"/>
+  <rect x="534" y="190" width="76" height="30" rx="10" fill="#FFE3D1" stroke="#FF6C0C" stroke-width="1.5"/>
+  <text x="572" y="246" font-size="14" fill="#2c2c2c" text-anchor="middle">Cell</text>
+  <text x="572" y="264" font-size="14" fill="#2c2c2c" text-anchor="middle">processes</text>
+
+  <text x="320" y="324" font-size="14" fill="#2c2c2c" text-anchor="middle">Ran mutation effects track switch-cycle speed, not binding site</text>
+</svg>

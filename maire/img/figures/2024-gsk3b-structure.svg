@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" font-family="Inter, -apple-system, 'Helvetica Neue', Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Real phosphate priming versus an aspartate mimic in GSK-3β</title>
+  <desc id="d">Two side-by-side panels. Left: the kinase GSK-3β holds a β-catenin peptide whose priming site carries a phosphate, and quickly adds a new phosphate. Right: the priming phosphate is replaced by an aspartate mimic; the peptide binds the same way, but the new phosphate is added about 1000-fold more slowly.</desc>
+  <defs>
+    <marker id="ah-o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#FF6C0C"/>
+    </marker>
+    <marker id="ah-m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#666666"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="640" height="360" fill="#ffffff"/>
+
+  <!-- divider -->
+  <line x1="320" y1="40" x2="320" y2="270" stroke="#bbbbbb" stroke-width="1.5" stroke-dasharray="4 5"/>
+
+  <!-- LEFT PANEL: phosphoprimed -->
+  <text x="168" y="56" text-anchor="middle" font-size="15" font-weight="600" fill="#2c2c2c">Phosphate-primed</text>
+  <text x="54" y="104" font-size="13" fill="#666666">β-catenin</text>
+  <ellipse cx="116" cy="186" rx="70" ry="56" fill="#D6ECEE" stroke="#2A7F86" stroke-width="2"/>
+  <text x="116" y="200" text-anchor="middle" font-size="15" font-weight="600" fill="#2A7F86">GSK-3β</text>
+  <!-- peptide -->
+  <line x1="60" y1="130" x2="172" y2="130" stroke="#666666" stroke-width="2"/>
+  <circle cx="64" cy="130" r="7" fill="#f3f3f3" stroke="#666666" stroke-width="1.5"/>
+  <circle cx="86" cy="130" r="7" fill="#f3f3f3" stroke="#666666" stroke-width="1.5"/>
+  <circle cx="108" cy="130" r="8" fill="#ffffff" stroke="#FF6C0C" stroke-width="2"/>
+  <circle cx="148" cy="130" r="11" fill="#2A7F86" stroke="#2A7F86" stroke-width="1.5"/>
+  <text x="148" y="135" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">P</text>
+  <circle cx="172" cy="130" r="7" fill="#f3f3f3" stroke="#666666" stroke-width="1.5"/>
+  <!-- reaction -->
+  <line x1="198" y1="186" x2="244" y2="186" stroke="#FF6C0C" stroke-width="3" marker-end="url(#ah-o)"/>
+  <text x="221" y="212" text-anchor="middle" font-size="14" font-weight="600" fill="#FF6C0C">fast</text>
+  <circle cx="276" cy="186" r="14" fill="#FF6C0C" stroke="#FF6C0C" stroke-width="1.5"/>
+  <text x="276" y="191" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">P</text>
+
+  <!-- RIGHT PANEL: aspartate mimic -->
+  <text x="476" y="56" text-anchor="middle" font-size="15" font-weight="600" fill="#2c2c2c">Aspartate mimic</text>
+  <ellipse cx="424" cy="186" rx="70" ry="56" fill="#D6ECEE" stroke="#2A7F86" stroke-width="2"/>
+  <text x="424" y="200" text-anchor="middle" font-size="15" font-weight="600" fill="#2A7F86">GSK-3β</text>
+  <line x1="368" y1="130" x2="480" y2="130" stroke="#666666" stroke-width="2"/>
+  <circle cx="372" cy="130" r="7" fill="#f3f3f3" stroke="#666666" stroke-width="1.5"/>
+  <circle cx="394" cy="130" r="7" fill="#f3f3f3" stroke="#666666" stroke-width="1.5"/>
+  <circle cx="416" cy="130" r="8" fill="#ffffff" stroke="#FF6C0C" stroke-width="2"/>
+  <circle cx="456" cy="130" r="11" fill="#f3f3f3" stroke="#666666" stroke-width="1.5"/>
+  <text x="456" y="135" text-anchor="middle" font-size="13" font-weight="700" fill="#666666">D</text>
+  <circle cx="480" cy="130" r="7" fill="#f3f3f3" stroke="#666666" stroke-width="1.5"/>
+  <line x1="506" y1="186" x2="552" y2="186" stroke="#666666" stroke-width="1.5" stroke-dasharray="4 4" marker-end="url(#ah-m)"/>
+  <text x="529" y="212" text-anchor="middle" font-size="14" font-weight="600" fill="#C0392B">~1000×</text>
+  <text x="529" y="229" text-anchor="middle" font-size="14" font-weight="600" fill="#C0392B">slower</text>
+  <circle cx="584" cy="186" r="14" fill="#FFE3D1" stroke="#FF6C0C" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <text x="584" y="191" text-anchor="middle" font-size="14" font-weight="700" fill="#FF6C0C" fill-opacity="0.6">P</text>
+
+  <!-- takeaway -->
+  <text x="320" y="326" text-anchor="middle" font-size="14" fill="#2c2c2c">Same bound shape, yet only a real phosphate primes fast catalysis</text>
+</svg>
